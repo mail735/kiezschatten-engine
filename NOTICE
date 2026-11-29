@@ -1,0 +1,30 @@
+Schatten-Engine (Swift-Paket „KiezschattenKit“, öffentlicher Kern)
+Copyright (c) 2026 Jakob Schmitt — Lizenz: GNU Affero General Public License v3.0 (AGPL-3.0), siehe LICENSE
+
+Methodische Vorlage
+-------------------
+Der Ansatz (Schattenwurf durch Verschieben von Gebäudegrundrissen entlang des
+Schattenvektors, Gehweg-Versatz neben der Fahrbahn, Sonnen-Vermeidungsparameter α)
+stammt aus:
+
+  CoolWalks / MinistryOfCoolWalks.jl / ShadowGraphs.jl / CoolWalksUtils.jl
+  Henrik Wolf, Ane Rahbek Vierø, Michael Szell
+  https://github.com/henrik-wolf  –  Lizenz: MIT
+  Paper: „CoolWalks for active mobility in urban street networks“, arXiv:2405.01225
+
+Aus diesen Projekten wurde kein Quellcode kopiert. Die Umsetzung entstand zuerst als
+Python-Prototyp und wurde dann neu in Swift geschrieben (Kommentare „Port von *.py“
+verweisen auf diesen Prototyp, der nicht Teil dieses Repos ist).
+
+Daten-Quellen (nicht in diesem Repo enthalten)
+----------------------------------------------
+Die Engine verarbeitet Kartendaten aus OpenStreetMap:
+  © OpenStreetMap-Mitwirkende, Open Database License (ODbL) 1.0
+  https://www.openstreetmap.org/copyright
+Wer mit dieser Engine OSM-Daten anzeigt oder weitergibt, muss die ODbL-Pflichten
+(Namensnennung, Weitergabe abgeleiteter Datenbanken unter ODbL) selbst erfüllen.
+
+Fachquelle im Code
+------------------
+Schattenwert kahler Baumkronen: Heisler (1986), J. Climate Appl. Meteor. 25
+(siehe Kommentar in Sources/KiezschattenKit/Shadow.swift).
